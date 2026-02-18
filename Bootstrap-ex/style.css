@@ -1,15 +1,19 @@
 :root {
     --main-bg-color: black;
-    --card-bg-color: brown;
-    --text-color: lightpink;
-    --neon-green: green;
-
+    --card-bg-color: rgb(255, 159, 236);
+    --text-color: black;
+    --neon-green: rgb(255, 255, 255);
+    --accent-fuchsia:rgb(255, 159, 236);
+    --navbar-ivory: rgb(255, 52, 214);
 }
 
 body {
-    background-color: var(--bgcolor);
-    color: var (--text-color)
+    background-color: var(--main-bg-color);
+    color: var(--text-color);
+    font-family: 'DM Mono', monospace;
+    padding-top: 80px;
 }
+
 
 h1,h2,h3,h4,h5 {
     color: var(--neon-green)
@@ -18,23 +22,59 @@ h1,h2,h3,h4,h5 {
 
 .card {
     background-color: var(--card-bg-color)!important;
-    color: vari(--text-color)!important;
+    color: var(--text-color)!important;
+    border: 2px solid var(--accent-fuchsia);
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: scale(1.05);
 }
 
 
 .badge {
-    background-color: var(--neon-color)!important;
+    background-color: var(--neon-green)!important;
     color: var(--main-bg-color)!important;
 }
 
 .navbar {
-    background-color: var(--main-bg-color);
+    background-color: var(--navbar-ivory) !important;
     color: var(--text-color)!important;
-    border-bottom: solid 1px 
+    border-bottom: solid 1px black;
 }
+
 
 .navbar-brand {
     color:var(--neon-green)!important;
 }
 
 .navbar-expand-lg
+
+.form-control {
+    border: 2px solid black;
+}
+
+.card-img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    display: block;
+    transition: opacity 0.4s ease;
+}
+
+.img-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+.card:hover .img-hover {
+    opacity: 1;
+}
+

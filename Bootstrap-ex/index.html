@@ -5,12 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+
+<link rel="stylesheet" href="style.css">
+
     <title>Bootstrap</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!--Script JS-->
+
+<script>
+const input = document.getElementById("searchInput");
+const cards = document.querySelectorAll(".album-card");
+
+input.addEventListener("keyup", function () {
+
+let value = this.value.toLowerCase();
+
+cards.forEach(card => {
+
+let title = card.dataset.title.toLowerCase();
+let artist = card.dataset.artist.toLowerCase();
+
+if (title.includes(value) || artist.includes(value)) {
+card.style.display = "block";
+} else {
+card.style.display = "none";
+}
+
+});
+
+});
+</script>
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Navbar</a>
+    <a class="navbar-brand" href="#">Menu</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -49,13 +79,13 @@
 
 <section id="preferiti" class="py-5">
     <div class="container">
-    <h2 class="text-center mb-4">Album</h2>
+    <h2 class="text-center mb-4">ALBUM</h2>
     <div class="row g-4">
         <!--Card 1-->
         <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="card h-100">
                 <div class="overflow-hidden position-relative">
-                <img src="assets/1.jpg" class="card-img-top" alt="Black Holes and Revelations album cover">
+                <img src="assets/1.webp" class="card-img-top" alt="Black Holes and Revelations album cover">
                 <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Progressive rock</span>
         </div>
         
@@ -73,7 +103,7 @@
         <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="card h-100">
                 <div class="overflow-hidden position-relative">
-                <img src="assets/2.jpg" class="card-img-top" alt="Radical Optimism album cover">
+                <img src="assets/2.webp" class="card-img-top" alt="Radical Optimism album cover">
                 <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Dance pop</span>
             </div>
             <div class="card-body">
@@ -90,7 +120,7 @@
         <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="card h-100">
                 <div class="overflow-hidden position-relative">
-                <img src="assets/3.jpg" class="card-img-top" alt="Mayhem album cover">
+                <img src="assets/3.webp" class="card-img-top" alt="Mayhem album cover">
                 <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Synth-pop</span>
             </div>
             <div class="card-body">
@@ -107,7 +137,7 @@
         <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="card h-100">
                 <div class="overflow-hidden position-relative">
-                <img src="assets/4.jpg" class="card-img-top" alt="Future Nostalgia album cover">
+                <img src="assets/4.webp" class="card-img-top" alt="Future Nostalgia album cover">
                 <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Dance-pop</span>
             </div>
             <div class="card-body">
@@ -124,7 +154,7 @@
         <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="card h-100">
                 <div class="overflow-hidden position-relative">
-                <img src="assets/5.jpg" class="card-img-top" alt="Hurry Up Tomorrow album cover">
+                <img src="assets/5.webp" class="card-img-top" alt="Hurry Up Tomorrow album cover">
                 <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">	Synth-pop</span>
             </div>
             <div class="card-body">
@@ -141,7 +171,7 @@
         <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="card h-100">
                 <div class="overflow-hidden position-relative">
-                <img src="assets/6.jpg" class="card-img-top" alt="album cover">
+                <img src="assets/6.webp" class="card-img-top" alt="album cover">
                 <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Funk / Soul</span>
             </div>
             <div class="card-body">
@@ -158,7 +188,7 @@
         <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="card h-100">
                 <div class="overflow-hidden position-relative">
-                <img src="assets/7.jpg" class="card-img-top" alt="The Fame album cover">
+                <img src="assets/7.webp" class="card-img-top" alt="The Fame album cover">
                 <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Electropop</span>
             </div>
             <div class="card-body">
@@ -175,7 +205,7 @@
         <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="card h-100">
                 <div class="overflow-hidden position-relative">
-                <img src="assets/8.jpg" class="card-img-top" alt="Absolution album cover">
+                <img src="assets/8.webp" class="card-img-top" alt="Absolution album cover">
                 <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Alternative rock</span>
             </div>
             <div class="card-body">
@@ -190,6 +220,47 @@
 
         </div>
     </div>
+
+
+<!--Barra di Ricerca funzionante-->
+
+<input id="searchInput" class="form-control me-2" type="search" placeholder="Search">
+
+<!--Dataset-->
+<div class="col-lg-3 col-md-4 col-sm-6 album-card"
+     data-title="Black Holes and Revelations"
+     data-artist="Muse">
+</div>
+<div class="col-lg-3 col-md-4 col-sm-6 album-card"
+     data-title="Future Nostalgia"
+     data-artist="Dua lipa">
+</div>
+<div class="col-lg-3 col-md-4 col-sm-6 album-card"
+     data-title="Radical Optimism"
+     data-artist="Dua Lipa">
+</div>
+<div class="col-lg-3 col-md-4 col-sm-6 album-card"
+     data-title="The Fame"
+     data-artist="Lady Gaga">
+</div>
+<div class="col-lg-3 col-md-4 col-sm-6 album-card"
+     data-title="Mayhem"
+     data-artist="Lady Gaga">
+</div>
+<div class="col-lg-3 col-md-4 col-sm-6 album-card"
+     data-title="Absolution"
+     data-artist="Muse">
+</div>
+<div class="col-lg-3 col-md-4 col-sm-6 album-card"
+     data-title="3:33"
+     data-artist="Amber Mark">
+</div>
+<div class="col-lg-3 col-md-4 col-sm-6 album-card"
+     data-title="Hurry up tomorrow"
+     data-artist="The Weeknd">
+</div>
+
+
 
 </body>
 </html>
