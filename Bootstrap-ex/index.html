@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+    <title>Bootstrap</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">MyMusic</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#preferiti">Album preferiti</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#album">Miglior album</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!--Sezione Album preferiti con cards-->
+
+<section id="preferiti" class="py-5">
+    <div class="container">
+    <h2 class="text-center mb-4">Album</h2>
+    <div class="row g-4">
+        <!--Card 1-->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100">
+                <div class="overflow-hidden position-relative">
+                <img src="assets/1.jpg" class="card-img-top" alt="Black Holes and Revelations album cover">
+                <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Progressive rock</span>
+        </div>
+        
+            <div class="card-body">
+                <h5 class="card-title">Black Holes and Revelations</h5>
+                <p class="card-text">
+                    Muse
+                </p>
+                <small>45:28 min</small>
+            </div>
+            </div>
+        </div>
+
+            <!--Card 2-->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100">
+                <div class="overflow-hidden position-relative">
+                <img src="assets/2.jpg" class="card-img-top" alt="Radical Optimism album cover">
+                <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Dance pop</span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Radical Optimism</h5>
+                <p class="card-text">
+                    Dua Lipa
+                </p>
+                <small>36:31</small>
+            </div>
+            </div>
+            </div>
+
+            <!--Card 3-->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100">
+                <div class="overflow-hidden position-relative">
+                <img src="assets/3.jpg" class="card-img-top" alt="Mayhem album cover">
+                <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Synth-pop</span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Mayhem</h5>
+                <p class="card-text">
+                    Lady Gaga
+                </p>
+                <small>53:04</small>
+            </div>
+            </div>
+            </div>
+
+            <!--Card 4-->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100">
+                <div class="overflow-hidden position-relative">
+                <img src="assets/4.jpg" class="card-img-top" alt="Future Nostalgia album cover">
+                <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Dance-pop</span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Future Nostalgia</h5>
+                <p class="card-text">
+                    Dua Lipa
+                </p>
+                <small>37:17</small>
+            </div>
+            </div>
+            </div>
+
+            <!--Card 5-->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100">
+                <div class="overflow-hidden position-relative">
+                <img src="assets/5.jpg" class="card-img-top" alt="Hurry Up Tomorrow album cover">
+                <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">	Synth-pop</span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Hurry Up Tomorrow</h5>
+                <p class="card-text">
+                    The Weeknd
+                </p>
+                <small>84:39</small>
+            </div>
+            </div>
+            </div>
+
+            <!--Card 6-->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100">
+                <div class="overflow-hidden position-relative">
+                <img src="assets/6.jpg" class="card-img-top" alt="album cover">
+                <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Funk / Soul</span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Album</h5>
+                <p class="card-text">
+                    Amber Mark
+                </p>
+                <small>24:18</small>
+            </div>
+            </div>
+            </div>
+
+            <!--Card 7-->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100">
+                <div class="overflow-hidden position-relative">
+                <img src="assets/7.jpg" class="card-img-top" alt="The Fame album cover">
+                <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Electropop</span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">The Fame</h5>
+                <p class="card-text">
+                    Lady Gaga
+                </p>
+                <small>50:20</small>
+            </div>
+            </div>
+            </div>
+
+            <!--Card 8-->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100">
+                <div class="overflow-hidden position-relative">
+                <img src="assets/8.jpg" class="card-img-top" alt="Absolution album cover">
+                <span class="badge text-bg-primary position-absolute top-0 end-0 m-2">Alternative rock</span>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Absolution</h5>
+                <p class="card-text">
+                    Muse
+                </p>
+                <small>52:19</small>
+            </div>
+        </div>
+        </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

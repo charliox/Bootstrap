@@ -1,0 +1,40 @@
+:root {
+    --main-bg-color: black;
+    --card-bg-color: brown;
+    --text-color: lightpink;
+    --neon-green: green;
+
+}
+
+body {
+    background-color: var(--bgcolor);
+    color: var (--text-color)
+}
+
+h1,h2,h3,h4,h5 {
+    color: var(--neon-green)
+
+}
+
+.card {
+    background-color: var(--card-bg-color)!important;
+    color: vari(--text-color)!important;
+}
+
+
+.badge {
+    background-color: var(--neon-color)!important;
+    color: var(--main-bg-color)!important;
+}
+
+.navbar {
+    background-color: var(--main-bg-color);
+    color: var(--text-color)!important;
+    border-bottom: solid 1px 
+}
+
+.navbar-brand {
+    color:var(--neon-green)!important;
+}
+
+.navbar-expand-lg
